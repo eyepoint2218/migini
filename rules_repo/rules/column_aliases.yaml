@@ -1,0 +1,13 @@
+birth_date:
+  - 생년월일
+  - 출생일
+  - birthday
+  - dob
+phone_e164:
+  - 휴대전화
+  - mobile_phone
+  - tel
+amount_krw:
+  - 결제금액
+  - 금액_krw
+  - amt
